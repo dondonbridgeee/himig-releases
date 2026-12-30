@@ -185,6 +185,6 @@ Himig builds on open-source software and public community services. Full license
 
 <div align="center">
 
-Made with ❤️ by **Dondon Devs** · **Himig** © 2026
+**Himig** by **Dondon Devs** © 2026
 
 </div>
